@@ -1,0 +1,29 @@
+2025-12-17 17:14:33,321 - INFO - ============================================================
+2025-12-17 17:14:33,321 - INFO - SpaceIQ Auto-Booking Script Started
+2025-12-17 17:14:33,322 - INFO - ============================================================
+2025-12-17 17:14:33,323 - INFO - Loaded 1 user(s) from users.json
+2025-12-17 17:14:33,323 - INFO - [Ram Pakanayev] Attempting to book HQ-5N-125 for 2025-12-19 (7:00-18:00 UTC)
+2025-12-17 17:14:34,193 - INFO - [Ram Pakanayev] SUCCESS! Booked HQ-5N-125 on 2025-12-19 (Floor: 5th Floor - Delivery NEW, Booking ID: Qm9va2luZy1Cb29raW5nLmNmOTE1MWI0LTBiNjEtNDdlOS04OWE0LTgyNTIwMGNhMTFhYw==)
+2025-12-17 17:14:34,194 - INFO - ------------------------------------------------------------
+2025-12-17 17:14:34,194 - INFO - Booking complete: 1 successful, 0 failed, 0 invalid, 0 skipped
+2025-12-17 17:14:34,195 - INFO - ============================================================
+2025-12-17 17:17:58,210 - INFO - ============================================================
+2025-12-17 17:17:58,210 - INFO - SpaceIQ Auto-Booking Script Started
+2025-12-17 17:17:58,211 - INFO - ============================================================
+2025-12-17 17:17:58,211 - INFO - Loaded 1 user(s) from users.json
+2025-12-17 17:17:58,212 - INFO - [Ram Pakanayev] Attempting to book HQ-5N-125 for 2025-12-19 (7:00-18:00 UTC)
+2025-12-17 17:17:58,995 - INFO - [Ram Pakanayev] SUCCESS! Booked HQ-5N-125 on 2025-12-19 (Floor: 5th Floor - Delivery NEW, Booking ID: Qm9va2luZy1Cb29raW5nLjQ1MjBkNTA1LWE1MzgtNGJmOC1iYjRiLTliODIxZTI2ODg0ZA==)
+2025-12-17 17:17:58,995 - INFO - ------------------------------------------------------------
+2025-12-17 17:17:58,995 - INFO - Booking complete: 1 successful, 0 failed, 0 invalid, 0 skipped
+2025-12-17 17:17:58,996 - INFO - ============================================================
+2025-12-17 17:34:14,073 - INFO - ============================================================
+2025-12-17 17:34:14,074 - INFO - SpaceIQ Auto-Booking Script Started
+2025-12-17 17:34:14,074 - INFO - ============================================================
+2025-12-17 17:34:14,075 - INFO - Loaded 2 user(s) from users.json
+2025-12-17 17:34:14,076 - INFO - [Ram Pakanayev] Attempting to book HQ-5N-125 for 2025-12-19 (7:00-18:00 UTC)
+2025-12-17 17:34:15,072 - INFO - [Ram Pakanayev] SUCCESS! Booked HQ-5N-125 on 2025-12-19 (Floor: 5th Floor - Delivery NEW, Booking ID: Qm9va2luZy1Cb29raW5nLmI5YWFmN2U5LTA3MmEtNDYxZS1iYTBlLTBjNmMyYjI3ZDU3MA==)
+2025-12-17 17:34:15,073 - INFO - [Idan Binayev] Attempting to book HQ-5N-128 for 2025-12-19 (7:00-18:00 UTC)
+2025-12-17 17:34:15,750 - ERROR - [Idan Binayev] API error: Some of your changes could not be saved.
+2025-12-17 17:34:15,751 - INFO - ------------------------------------------------------------
+2025-12-17 17:34:15,751 - INFO - Booking complete: 1 successful, 1 failed, 0 invalid, 0 skipped
+2025-12-17 17:34:15,752 - INFO - ============================================================

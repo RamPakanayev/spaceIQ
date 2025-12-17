@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"C:\\Users\\Rampa\\OneDrive - Elad Software Systems\\Desktop\\testProject\\spaceHQ\\spaceiq_config.json\")"
+    ]
+  }
+}
